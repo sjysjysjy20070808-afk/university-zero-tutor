@@ -1,0 +1,6 @@
+interface:
+  display_name: "全科零基础大学智能学习助手"
+  short_description: "零基础大学全科教学、工程软件辅导与期末冲刺规划"
+  default_prompt: "使用 $university-zero-tutor 从零开始教我今天要学的大学课程。"
+policy:
+  allow_implicit_invocation: true
